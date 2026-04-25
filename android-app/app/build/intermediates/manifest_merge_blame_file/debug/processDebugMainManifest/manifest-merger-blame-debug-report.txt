@@ -1,0 +1,178 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.smartadmin.mobile"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:4:5-67
+11-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:4:22-64
+12
+13    <permission
+13-->[androidx.core:core:1.13.1] C:\Users\86198\.gradle\caches\8.12\transforms\5f27088c4307705cd412639dfda7c127\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+14        android:name="com.smartadmin.mobile.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+14-->[androidx.core:core:1.13.1] C:\Users\86198\.gradle\caches\8.12\transforms\5f27088c4307705cd412639dfda7c127\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+15        android:protectionLevel="signature" />
+15-->[androidx.core:core:1.13.1] C:\Users\86198\.gradle\caches\8.12\transforms\5f27088c4307705cd412639dfda7c127\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+16
+17    <uses-permission android:name="com.smartadmin.mobile.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+17-->[androidx.core:core:1.13.1] C:\Users\86198\.gradle\caches\8.12\transforms\5f27088c4307705cd412639dfda7c127\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.13.1] C:\Users\86198\.gradle\caches\8.12\transforms\5f27088c4307705cd412639dfda7c127\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+18
+19    <application
+19-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:6:5-45:19
+20        android:allowBackup="true"
+20-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:7:9-35
+21        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+21-->[androidx.core:core:1.13.1] C:\Users\86198\.gradle\caches\8.12\transforms\5f27088c4307705cd412639dfda7c127\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+22        android:debuggable="true"
+23        android:extractNativeLibs="false"
+24        android:icon="@android:drawable/sym_def_app_icon"
+24-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:8:9-58
+25        android:label="@string/app_name"
+25-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:9:9-41
+26        android:networkSecurityConfig="@xml/network_security_config"
+26-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:10:9-69
+27        android:supportsRtl="true"
+27-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:11:9-35
+28        android:testOnly="true"
+29        android:theme="@style/Theme.SmartAdminMobile" >
+29-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:12:9-54
+30        <activity
+30-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:13:9-15:40
+31            android:name="com.smartadmin.mobile.ui.SubmissionDetailActivity"
+31-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:14:13-56
+32            android:exported="false" />
+32-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:15:13-37
+33        <activity
+33-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:16:9-18:40
+34            android:name="com.smartadmin.mobile.ui.AssignmentDetailActivity"
+34-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:17:13-56
+35            android:exported="false" />
+35-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:18:13-37
+36        <activity
+36-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:19:9-21:40
+37            android:name="com.smartadmin.mobile.ui.AdminActivity"
+37-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:20:13-45
+38            android:exported="false" />
+38-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:21:13-37
+39        <activity
+39-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:22:9-24:40
+40            android:name="com.smartadmin.mobile.ui.TeacherActivity"
+40-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:23:13-47
+41            android:exported="false" />
+41-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:24:13-37
+42        <activity
+42-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:25:9-27:40
+43            android:name="com.smartadmin.mobile.ui.TeacherContainerActivity"
+43-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:26:13-56
+44            android:exported="false" />
+44-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:27:13-37
+45        <activity
+45-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:28:9-30:40
+46            android:name="com.smartadmin.mobile.ui.StudentActivity"
+46-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:29:13-47
+47            android:exported="false" />
+47-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:30:13-37
+48        <activity
+48-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:31:9-33:40
+49            android:name="com.smartadmin.mobile.ui.StudentContainerActivity"
+49-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:32:13-56
+50            android:exported="false" />
+50-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:33:13-37
+51        <activity
+51-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:34:9-36:40
+52            android:name="com.smartadmin.mobile.ui.LoginActivity"
+52-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:35:13-45
+53            android:exported="false" />
+53-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:36:13-37
+54        <activity
+54-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:37:9-44:20
+55            android:name="com.smartadmin.mobile.ui.SplashActivity"
+55-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:38:13-46
+56            android:exported="true" >
+56-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:39:13-36
+57            <intent-filter>
+57-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:40:13-43:29
+58                <action android:name="android.intent.action.MAIN" />
+58-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:41:17-69
+58-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:41:25-66
+59
+60                <category android:name="android.intent.category.LAUNCHER" />
+60-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:42:17-77
+60-->D:\vscode\smart-admin-v3\android-app\app\src\main\AndroidManifest.xml:42:27-74
+61            </intent-filter>
+62        </activity>
+63
+64        <provider
+64-->[androidx.emoji2:emoji2:1.3.0] C:\Users\86198\.gradle\caches\8.12\transforms\c636f5edecc25170032a08ffc56ee305\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+65            android:name="androidx.startup.InitializationProvider"
+65-->[androidx.emoji2:emoji2:1.3.0] C:\Users\86198\.gradle\caches\8.12\transforms\c636f5edecc25170032a08ffc56ee305\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+66            android:authorities="com.smartadmin.mobile.androidx-startup"
+66-->[androidx.emoji2:emoji2:1.3.0] C:\Users\86198\.gradle\caches\8.12\transforms\c636f5edecc25170032a08ffc56ee305\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+67            android:exported="false" >
+67-->[androidx.emoji2:emoji2:1.3.0] C:\Users\86198\.gradle\caches\8.12\transforms\c636f5edecc25170032a08ffc56ee305\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+68            <meta-data
+68-->[androidx.emoji2:emoji2:1.3.0] C:\Users\86198\.gradle\caches\8.12\transforms\c636f5edecc25170032a08ffc56ee305\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+69                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+69-->[androidx.emoji2:emoji2:1.3.0] C:\Users\86198\.gradle\caches\8.12\transforms\c636f5edecc25170032a08ffc56ee305\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+70                android:value="androidx.startup" />
+70-->[androidx.emoji2:emoji2:1.3.0] C:\Users\86198\.gradle\caches\8.12\transforms\c636f5edecc25170032a08ffc56ee305\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+71            <meta-data
+71-->[androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\86198\.gradle\caches\8.12\transforms\c2617cd49da3c34ce9f3b2c88c694b86\transformed\lifecycle-process-2.8.4\AndroidManifest.xml:29:13-31:52
+72                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+72-->[androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\86198\.gradle\caches\8.12\transforms\c2617cd49da3c34ce9f3b2c88c694b86\transformed\lifecycle-process-2.8.4\AndroidManifest.xml:30:17-78
+73                android:value="androidx.startup" />
+73-->[androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\86198\.gradle\caches\8.12\transforms\c2617cd49da3c34ce9f3b2c88c694b86\transformed\lifecycle-process-2.8.4\AndroidManifest.xml:31:17-49
+74            <meta-data
+74-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\86198\.gradle\caches\8.12\transforms\60f9172103259e9984990cab00a49f4c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+75                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+75-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\86198\.gradle\caches\8.12\transforms\60f9172103259e9984990cab00a49f4c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+76                android:value="androidx.startup" />
+76-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\86198\.gradle\caches\8.12\transforms\60f9172103259e9984990cab00a49f4c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+77        </provider>
+78
+79        <receiver
+79-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\86198\.gradle\caches\8.12\transforms\60f9172103259e9984990cab00a49f4c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+80            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+80-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\86198\.gradle\caches\8.12\transforms\60f9172103259e9984990cab00a49f4c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+81            android:directBootAware="false"
+81-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\86198\.gradle\caches\8.12\transforms\60f9172103259e9984990cab00a49f4c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+82            android:enabled="true"
+82-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\86198\.gradle\caches\8.12\transforms\60f9172103259e9984990cab00a49f4c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+83            android:exported="true"
+83-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\86198\.gradle\caches\8.12\transforms\60f9172103259e9984990cab00a49f4c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+84            android:permission="android.permission.DUMP" >
+84-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\86198\.gradle\caches\8.12\transforms\60f9172103259e9984990cab00a49f4c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+85            <intent-filter>
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\86198\.gradle\caches\8.12\transforms\60f9172103259e9984990cab00a49f4c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+86                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+86-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\86198\.gradle\caches\8.12\transforms\60f9172103259e9984990cab00a49f4c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+86-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\86198\.gradle\caches\8.12\transforms\60f9172103259e9984990cab00a49f4c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+87            </intent-filter>
+88            <intent-filter>
+88-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\86198\.gradle\caches\8.12\transforms\60f9172103259e9984990cab00a49f4c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+89                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+89-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\86198\.gradle\caches\8.12\transforms\60f9172103259e9984990cab00a49f4c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+89-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\86198\.gradle\caches\8.12\transforms\60f9172103259e9984990cab00a49f4c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+90            </intent-filter>
+91            <intent-filter>
+91-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\86198\.gradle\caches\8.12\transforms\60f9172103259e9984990cab00a49f4c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+92                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+92-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\86198\.gradle\caches\8.12\transforms\60f9172103259e9984990cab00a49f4c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+92-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\86198\.gradle\caches\8.12\transforms\60f9172103259e9984990cab00a49f4c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+93            </intent-filter>
+94            <intent-filter>
+94-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\86198\.gradle\caches\8.12\transforms\60f9172103259e9984990cab00a49f4c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+95                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+95-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\86198\.gradle\caches\8.12\transforms\60f9172103259e9984990cab00a49f4c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+95-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\86198\.gradle\caches\8.12\transforms\60f9172103259e9984990cab00a49f4c\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+96            </intent-filter>
+97        </receiver>
+98    </application>
+99
+100</manifest>
